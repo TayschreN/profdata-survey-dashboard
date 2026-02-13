@@ -1,6 +1,6 @@
 # Análise de Pesquisa com Profissionais de Dados
 
-Projeto desenvolvido no **Power BI Desktop** com base em uma pesquisa realizada com **504 profissionais da área de dados**, com o objetivo de transformar dados brutos em insights estratégicos sobre carreira, salários, linguagens e satisfação profissional.
+#### Projeto desenvolvido no **Power BI Desktop** com base em uma pesquisa realizada com **504 profissionais da área de dados**, com o objetivo de transformar dados brutos em insights estratégicos sobre carreira, salários, linguagens e satisfação profissional.
 ---
 ![Preview](Dashboard.png)
 
@@ -89,3 +89,4 @@ O dashboard foi construído para permitir:
 1. Baixe o arquivo `.pbix`
 2. Abra no Power BI Desktop
 3. Explore os filtros e visualizações interativas
+
